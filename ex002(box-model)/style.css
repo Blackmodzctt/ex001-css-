@@ -1,0 +1,39 @@
+/*mudei a fonte do título*/
+.tit {
+    font-family: Arial;
+}
+
+/*configurações da caixa*/
+.post {
+    border: blue 4px solid; 
+    border-radius: 5%; /*tentando deixar a caixa redonda*/
+    background-color: #f3f3f3; /*troquei o fundo para não deixar tudo muito branco*/
+    font-family: Arial; /*arial melhor fonte para qualquer coisa na minha opinião*/
+    padding: 10px; /*separei um pouco o username do conteúdo*/
+    margin-left: 350px; /*tirei da esquerda e tentei centralizar*/
+    width: 300px; /*mexi na largura*/
+    
+}
+
+.botao {
+    /*troquei as cores pra não ficar cinza*/
+    background-color: red;
+    color: white; /*deixei branco pra ficar mais visivel*/
+    border-radius: 5%; /*deixei o botão redondinho*/
+    border: red; /*deixei a borda totalmente vermelha*/
+    height: 30px; /*aumentei a altura pra não ficar tão pequeno*/
+    margin-right: 10px; /*deixei separadinho os botões*/
+}
+
+.botao2 {
+    /*troquei as cores pra não ficar cinza*/
+    background-color: rgb(0, 8, 255);
+    color: white; /*deixei branco pra ficar mais visivel*/
+    border-radius: 5%; /*deixei o botão redondinho*/
+    border: rgb(0, 8, 255);
+    height: 30px;
+}
+
+#palala {
+    font-family: Arial;
+}
